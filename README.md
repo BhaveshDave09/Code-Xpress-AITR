@@ -1,9 +1,10 @@
 # 🕷️ Code-Xpress-AITR | 100 Days of Code
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:991B1B,100\:DC2626&height=190&section=header&text=CODE%20XPRESS&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=100%20Days%20%7C%20100%2B%20Problems%20%7C%20Zero%20Excuses&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:111827,50:991B1B,100\:DC2626\&height=190\&section=header\&text=CODE%20XPRESS\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=100%20Days%20%7C%20100%2B%20Problems%20%7C%20Zero%20Excuses\&descAlignY=60\&descSize=16)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:991B1B,100:DC2626&height=200&section=header&text=CODE%20XPRESS&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=100%20Days%20%7C%20100%2B%20Problems%20%7C%20Zero%20Excuses&descAlignY=60&descSize=17" width="100%"/>
 
+</div>
 ### 🕸️ 100 Days. 100+ Problems. Zero Excuses.
 
 **My journey from writing code to thinking like a problem solver.**
@@ -363,17 +364,13 @@ g++ -std=c++17 "Day 31.cpp" -o solution
 
 
 ---
+<div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:991B1B,100:111827&height=120&section=footer" width="100%"/>
 
 ### 🕷️ WITH GREAT POWER COMES GREAT RESPONSIBILITY.
 
 **31 DAYS DOWN. 69 TO GO.**
 
-*The journey isn't over until Day 100.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:DC2626,50:991B1B,100:111827&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:DC2626,50:991B1B,100:111827\&height=120\&section=footer)" width="100%"/>
-
-⭐ If you like this journey, consider starring the repository!
-
+</div>
 \</div>
