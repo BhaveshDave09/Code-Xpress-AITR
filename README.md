@@ -18,31 +18,73 @@
 \</div>
 
 ---
-
 ## 🕷️ MISSION CONTROL
 
-> Welcome, Peter Parker! Your mission is to solve 100 days of coding challenges, strengthen your DSA skills, and master the art of problem-solving.
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2500&pause=800&color=DC2626&center=true&vCenter=true&width=650&lines=SPIDER-MAN+TRAINING+PROTOCOL;MISSION+31+COMPLETED;NEXT+MISSION%3A+DAY+32;KEEP+BUILDING.+KEEP+SOLVING](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=700\&size=24\&duration=2500\&pause=800\&color=DC2626\&center=true\&vCenter=true\&width=650\&lines=SPIDER-MAN+TRAINING+PROTOCOL;MISSION+31+COMPLETED;NEXT+MISSION%3A+DAY+32;KEEP+BUILDING.+KEEP+SOLVING)." alt="Mission Control Animation"/>
+
+### ⚡ PETER PARKER'S CODING DASHBOARD
+
+*Welcome back, Spider-Man. Your next challenge awaits.*
+
+\</div>
 
 \<table>
 \<tr>
 \<td align="center" width="25%">
-\<h2>31\</h2>
-\*\*Days Completed\*\*
-\</td>
-\<td align="center" width="25%">
-\<h2>100\</h2>
-\*\*Days Target\*\*
-\</td>
-\<td align="center" width="25%">
-\<h2>31%\</h2>
-\*\*Progress\*\*
-\</td>
-\<td align="center" width="25%">
-\<h2>69\</h2>
-\*\*Missions Left\*\*
-\</td>
-\</tr>
-\</table>
+
+### 🔴 31
+
+**MISSIONS DONE**
+
+\</td> \<td align="center" width="25%">
+
+### ⚡ 100
+
+**TOTAL TARGET**
+
+\</td> \<td align="center" width="25%">
+
+### 🕸️ 31%
+
+**PROGRESS**
+
+\</td> \<td align="center" width="25%">
+
+### 🎯 69
+
+**MISSIONS LEFT**
+
+\</td> \</tr> \</table>
+
+### 🚨 SYSTEM PROGRESS
+
+\<div align="center">
+
+\<img src="[https://progress-bar.xyz/31/?width=600&color=DC2626&title=MISSION%20COMPLETION&suffix=%25](https://progress-bar.xyz/31/?width=600\&color=DC2626\&title=MISSION%20COMPLETION\&suffix=%25)" alt="31 percent mission progress"/>
+
+\</div>
+
+### 📡 CURRENT MISSION STATUS
+
+| System               | Status               |
+| :------------------- | :------------------- |
+| Spider-Sense         | 🟢 Active            |
+| C++ Training         | 🟢 Active            |
+| Binary Search Module | 🟢 Completed         |
+| Hashing Module       | 🟢 Completed         |
+| Linked List Module   | 🟢 Completed         |
+| Next Mission         | 🟡 Day 32 — Awaiting |
+
+### 🕷️ MISSION BRIEF
+
+> "With great power comes great responsibility."
+
+**Current Objective:** Complete 100 days of consistent problem-solving, master DSA patterns, and become a stronger developer.
+
+**Next Target:** DAY 32 / 100
+
 
 ### ⚡ Mission Progress
 
