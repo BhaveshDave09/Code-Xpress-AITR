@@ -1,418 +1,177 @@
-# 🕷️ Code-Xpress-AITR | 100 Days of Code
+# 🕷️ CODE XPRESS: THE 100-DAY CODING MISSION
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=1000&color=E62429&center=true&vCenter=true&width=650&lines=WITH+GREAT+POWER+COMES+GREAT+CODE.;100+DAYS.+100%2B+PROBLEMS.;ONE+SPIDER-MAN.+ONE+MISSION.;LEARN.+CODE.+REPEAT." alt="Animated typing banner" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:991B1B,100:DC2626&height=200&section=header&text=CODE%20XPRESS&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=100%20Days%20%7C%20100%2B%20Problems%20%7C%20Zero%20Excuses&descAlignY=60&descSize=17" width="100%"/>
-
-</div>
-### 🕸️ 100 Days. 100+ Problems. Zero Excuses.
-
-**My journey from writing code to thinking like a problem solver.**
-
-
-\
-
-
-*"Every problem solved is another step towards becoming better."*
-
-\</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/CHALLENGE-100%20DAYS-E62429?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/PROGRESS-37%2F100-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-success?style=for-the-badge" />
+</p>
 
 ---
-## 🕷️ MISSION CONTROL
 
-\<div align="center">
+<p align="center">
+  <b>🕸️ NEW YORK NEEDS A HERO. THE CODING WORLD NEEDS A PROBLEM SOLVER.</b>
+</p>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2500&pause=800&color=DC2626&center=true&vCenter=true&width=650&lines=SPIDER-MAN+TRAINING+PROTOCOL;MISSION+31+COMPLETED;NEXT+MISSION%3A+DAY+32;KEEP+BUILDING.+KEEP+SOLVING](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=700\&size=24\&duration=2500\&pause=800\&color=DC2626\&center=true\&vCenter=true\&width=650\&lines=SPIDER-MAN+TRAINING+PROTOCOL;MISSION+31+COMPLETED;NEXT+MISSION%3A+DAY+32;KEEP+BUILDING.+KEEP+SOLVING)." alt="Mission Control Animation"/>
+Welcome to my 100 Days of Code Xpress journey, where every DSA problem becomes a new Spider-Man mission!
 
-### ⚡ PETER PARKER'S CODING DASHBOARD
-
-*Welcome back, Spider-Man. Your next challenge awaits.*
-
-\</div>
-
-\<table>
-\<tr>
-\<td align="center" width="25%">
-
-### 🔴 31
-
-**MISSIONS DONE**
-
-\</td> \<td align="center" width="25%">
-
-### ⚡ 100
-
-**TOTAL TARGET**
-
-\</td> \<td align="center" width="25%">
-
-### 🕸️ 31%
-
-**PROGRESS**
-
-\</td> \<td align="center" width="25%">
-
-### 🎯 69
-
-**MISSIONS LEFT**
-
-\</td> \</tr> \</table>
-
-### 🚨 SYSTEM PROGRESS
-
-\<div align="center">
-
-\<img src="[https://progress-bar.xyz/31/?width=600&color=DC2626&title=MISSION%20COMPLETION&suffix=%25](https://progress-bar.xyz/31/?width=600\&color=DC2626\&title=MISSION%20COMPLETION\&suffix=%25)" alt="31 percent mission progress"/>
-
-\</div>
-
-### 📡 CURRENT MISSION STATUS
-
-| System               | Status               |
-| :------------------- | :------------------- |
-| Spider-Sense         | 🟢 Active            |
-| C++ Training         | 🟢 Active            |
-| Binary Search Module | 🟢 Completed         |
-| Hashing Module       | 🟢 Completed         |
-| Linked List Module   | 🟢 Completed         |
-| Next Mission         | 🟡 Day 32 — Awaiting |
-
-### 🕷️ MISSION BRIEF
+Inspired by Peter Parker's determination, this challenge is about improving problem-solving skills, mastering Data Structures and Algorithms, and becoming a better developer — one mission at a time.
 
 > "With great power comes great responsibility."
 
-**Current Objective:** Complete 100 days of consistent problem-solving, master DSA patterns, and become a stronger developer.
-
-**Next Target:** DAY 32 / 100
-
-
-### ⚡ Mission Progress
-
-
-
-**Current Status:** 🟢 Phase 2 — Core DSA
+And with great consistency comes great problem-solving!
 
 ---
 
-## 🎯 ABOUT THE CHALLENGE
+## 🕸️ MISSION CONTROL
 
-Organized annually by the **Acropolis Institute of Technology and Research (AITR) ACM Student Chapter**, 100 Days of Code Xpress is a consistency-driven coding sprint focused on developing problem-solving habits, algorithmic thinking, and competitive programming skills.
+| Mission Parameter | Current Status |
+|:---|:---|
+| 🕷️ Hero | BHAVESH DAVE |
+| 🎯 Mission | 100 Days of DSA |
+| ⚡ Completed Missions | 37 |
+| 🚀 Remaining Missions | 63 |
+| 💻 Language | C++ |
+| 🏙️ Headquarters | AITR |
+| 🔥 Mission Status | Active |
 
-### My Objectives
+### Mission Progress
 
-- [x] Start the challenge with C++.
-- [x] Maintain consistency for the first 31 days.
-- [ ] Solve at least 1–2 problems every day.
-- [ ] Master Arrays, Strings, STL, Searching, Sorting, Linked Lists, Trees and Graphs.
-- [ ] Improve problem-solving and algorithmic thinking.
-- [ ] Write clean and optimized code.
-- [ ] Analyze Time and Space Complexity for every solution.
-- [ ] Complete all 100 days!
+<p align="center">
+  <img src="https://progress-bar.xyz/37/?width=600&color=E62429&title=MISSION+PROGRESS" />
+</p>
 
----
-
-## 🗺️ THE FOUR PHASES
-
-\<details open>
-\<summary>\<b>🟢 Phase 1 — Foundations (Day 01–25) | COMPLETED\</b>\</summary>
-
-Focus: C++ fundamentals, arrays, strings, basic algorithms, Two Pointers, Sliding Window and foundational DSA patterns.
-
-**Status:** 25/25 days completed.
-
-\</details>
-
-\<details open>
-\<summary>\<b>🔴 Phase 2 — Core DSA (Day 26–50) | IN PROGRESS\</b>\</summary>
-
-Focus: Binary Search, Hashing, Sorting, Linked Lists, C++ STL and advanced problem-solving patterns.
-
-**Status:** 6/25 days completed.
-
-\</details>
-
-\<details>
-\<summary>\<b>🔵 Phase 3 — Linear & Non-Linear Structures (Day 51–75)\</b>\</summary>
-
-Focus: Linked Lists, Stacks, Queues, Trees, Heaps and related data structures.
-
-**Status:** Upcoming.
-
-\</details>
-
-\<details>
-\<summary>\<b>🟣 Phase 4 — Advanced Problem Solving (Day 76–100)\</b>\</summary>
-
-Focus: Graphs, Greedy Algorithms, Dynamic Programming and advanced algorithms.
-
-**Status:** Upcoming.
-
-\</details>
+**37 / 100 missions completed. The adventure continues!**
 
 ---
 
-## 🕸️ DAILY MISSION LOG
+## 🎮 THE SPIDER-MAN PROTOCOL
 
-Every problem is a mission. Every solution is progress.
+Every day comes with a new mission:
 
-### 🕷️ Mission Archive
-
-|          Mission Range         |    Status    | Focus                        |
-| :----------------------------: | :----------: | :--------------------------- |
-| [Day 01–10](#phase-1-missions) | 🟢 Completed | Foundations                  |
-| [Day 11–20](#phase-1-missions) | 🟢 Completed | Arrays & Strings             |
-| [Day 21–30](#phase-2-missions) | 🟢 Completed | Advanced Searching & Sorting |
-|   [Day 31](#phase-2-missions)  | 🔴 Completed | Linked Lists                 |
-
-### PHASE 1 — FOUNDATIONS
-
-|  Day  | Mission Name                           | Topic                    |
-| :---: | :------------------------------------- | :----------------------- |
-|   01  | Spider-Man Building Height Gain        | Arrays / Greedy          |
-|   02  | Missing Number in New York             | Arrays                   |
-|   03  | Rearranging Web Shooters               | Arrays                   |
-|   04  | Mission 04                             | See solution             |
-|   05  | Mission 05                             | See solution             |
-|   06  | Mission 06                             | See solution             |
-|   07  | Duplicate Gadget in Parker's Bag       | Arrays / Hashing         |
-|   08  | The Consecutive Clues                  | Arrays                   |
-|   09  | Mission 09                             | See solution             |
-|   10  | The Reversed Message                   | Strings                  |
-| 11–17 | Earlier missions                       | See individual solutions |
-|   18  | Spider-Man and the Missing Web Tracker | Arrays                   |
-| 19–24 | Earlier missions                       | See individual solutions |
-|   25  | Spider-Man's Rotated Signal Scanner    | Binary Search            |
-
-### PHASE 2 — CORE DSA
-
-| Day | Mission Name                            | Topic                   | Approach                            |
-| :-: | :-------------------------------------- | :---------------------- | :---------------------------------- |
-|  26 | Search in Rotated Sorted Array          | Binary Search           | Modified Binary Search              |
-|  27 | Find Peak Element                       | Binary Search           | Binary Search on Slope              |
-|  28 | First and Last Position in Sorted Array | Binary Search           | Lower & Upper Bound                 |
-|  29 | Time Based Key-Value Store              | Hashing / Binary Search | Hash Map + Binary Search            |
-|  30 | The Symbiote Signal Sort                | Hashing / Sorting       | Frequency Counting + Custom Sorting |
-|  31 | Reverse the Web Trail                   | Linked List             | Iterative Pointer Reversal          |
+- 🕷️ **Identify the threat:** Understand the problem.
+- 🧠 **Analyze the situation:** Find the optimal approach.
+- 💻 **Execute the mission:** Write and test the solution.
+- ⚡ **Upgrade abilities:** Learn new DSA concepts.
+- 🏆 **Save the city:** Complete another challenge.
 
 ---
 
-## 🧠 THE SPIDER SENSE — APPROACH TRACKER
+## 📡 DAILY MISSION ARCHIVE
 
-Click a mission to understand the logic behind its solution.
+<details open>
+<summary><b>🕸️ MISSION LOG — DAYS 1–10</b></summary>
 
-\<details> \<summary>\<b>🕸️ Day 26 — Search in Rotated Sorted Array\</b>\</summary>
+| Day | Mission |
+|:---:|---|
+| 01 | Spider-Man Web Swing |
+| 02 | Missing Number in New York |
+| 03 | Rearranging Web Shooters |
+| 04–06 | Daily Spider-Man Missions |
+| 07 | Duplicate Gadget in Parker's Bag |
+| 08 | The Consecutive Clues |
+| 09 | Daily Spider-Man Mission |
+| 10 | The Reversed Message |
 
-**Pattern:** Modified Binary Search
+</details>
 
-**Approach:**
+<details>
+<summary><b>🕸️ MISSION LOG — DAYS 11–20</b></summary>
 
-1. Find the middle element.
-2. Check whether the left half or right half is sorted.
-3. Determine whether the target lies inside the sorted half.
-4. Eliminate the other half.
-5. Repeat until the target is found.
+Daily missions 11–20: Explore the repository's corresponding solution files.
 
-**Time Complexity:** O(log n)
+</details>
 
-**Space Complexity:** O(1)
+<details>
+<summary><b>🕸️ MISSION LOG — DAYS 21–30</b></summary>
 
-\</details>
+| Day | Mission |
+|:---:|---|
+| 21–24 | Daily Spider-Man Missions |
+| 25 | Find Rotated Array Minimum (Spider-Man's Rotated Signal Scanner) |
+| 26 | Search in Rotated Sorted Array |
+| 27 | Find Peak Element |
+| 28 | First and Last Position in Sorted Array |
+| 29 | Time Based Key Value Store |
+| 30 | The Simbiote Signal Sort |
 
-\<details>
-\<summary>\<b>🕸️ Day 27 — Find Peak Element\</b>\</summary>
+</details>
 
-**Pattern:** Binary Search on Slope
+<details>
+<summary><b>🕸️ MISSION LOG — DAYS 31–37</b></summary>
 
-**Approach:**
+| Day | Mission |
+|:---:|---|
+| 31 | Reverse the Web Trail |
+| 32–37 | Daily Spider-Man Missions |
 
-1. Calculate the middle index.
-2. Compare the middle element with its right neighbor.
-3. If the middle element is smaller, search the right half.
-4. Otherwise, search the left half including the middle.
-5. Continue until a peak is found.
-
-**Time Complexity:** O(log n)
-
-**Space Complexity:** O(1)
-
-\</details>
-
-\<details>
-\<summary>\<b>🕸️ Day 28 — First and Last Position in Sorted Array\</b>\</summary>
-
-**Pattern:** Lower Bound and Upper Bound
-
-**Approach:**
-
-1. Apply binary search to find the first occurrence.
-2. Apply another binary search to find the last occurrence.
-3. Return both indices.
-4. If the target does not exist, return -1 for both.
-
-**Time Complexity:** O(log n)
-
-**Space Complexity:** O(1)
-
-\</details>
-
-\<details>
-\<summary>\<b>🕸️ Day 29 — Time Based Key-Value Store\</b>\</summary>
-
-**Pattern:** Hash Map + Binary Search
-
-**Approach:**
-
-1. Store each key with its timestamp-value pairs.
-2. For SET, append the new timestamp and value.
-3. For GET, find the greatest timestamp less than or equal to the requested timestamp.
-4. Use binary search to locate the required entry.
-
-**Time Complexity:**
-
-- SET: O(1) amortized
-- GET: O(log n)
-
-**Space Complexity:** O(n)
-
-\</details>
-
-\<details> \<summary>\<b>🕸️ Day 30 — The Symbiote Signal Sort\</b>\</summary>
-
-**Pattern:** Frequency Counting + Custom Sorting
-
-**Approach:**
-
-1. Count the frequency of every character using a hash map.
-2. Sort characters by descending frequency.
-3. If frequencies are equal, arrange characters in ascending order.
-4. Construct the final string.
-
-**Time Complexity:** O(n + k log k)
-
-**Space Complexity:** O(k)
-
-Here, n is the string length and k is the number of distinct characters.
-
-\</details>
-
-\<details>
-\<summary>\<b>🕸️ Day 31 — Reverse the Web Trail\</b>\</summary>
-
-**Pattern:** Linked List Reversal
-
-**Approach:**
-
-1. Initialize three pointers: previous, current and next.
-2. Store the next node before changing the link.
-3. Reverse the current node's pointer.
-4. Move previous and current forward.
-5. Return the previous pointer as the new head.
-
-**Time Complexity:** O(n)
-
-**Space Complexity:** O(1)
-
-\</details>
+</details>
 
 ---
 
-## 🧩 DSA SKILL TREE
+## ⚡ SPIDER-SENSE: SKILLS UNLOCKED
 
-My learning journey through different problem-solving patterns.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" />
+</p>
 
-| Topic / Pattern | Skills Practiced                         |
-| :-------------- | :--------------------------------------- |
-| Arrays          | Traversal, manipulation, prefix sums     |
-| Strings         | Reversal, frequency counting, substrings |
-| Two Pointers    | Pair searching, array optimization       |
-| Sliding Window  | Fixed and variable window                |
-| Hashing         | Frequency maps, key-value storage        |
-| Sorting         | Custom sorting, frequency ordering       |
-| Binary Search   | Standard, modified, rotated arrays       |
-| Linked Lists    | Pointer manipulation, reversal           |
-
----
-
-## 📂 REPOSITORY STRUCTURE
-
-```text
-Code-Xpress-AITR/
-│
-├── Day 01.cpp
-├── Day 02.cpp
-├── Day 03.cpp
-├── ...
-├── Day 25.cpp
-├── Day 26.cpp
-├── Day 27.cpp
-├── Day 28.cpp
-├── Day 29.cpp
-├── Day 30.cpp
-├── Day 31.cpp
-│
-└── README.md
-```
-
-*Each daily file contains the corresponding C++ solution.*
+- Arrays and Strings
+- Searching and Sorting
+- Hashing
+- Two Pointers and Sliding Window
+- Linked Lists
+- Binary Search
+- Problem-solving and algorithmic thinking
 
 ---
 
-## ⚙️ HOW TO RUN LOCALLY
+## 🏆 ACHIEVEMENT SYSTEM
 
-```bash
-# Clone the repository
-git clone https://github.com/BhaveshDave09/Code-Xpress-AITR.git
+| Milestone | Achievement |
+|:---:|---|
+| Day 10 | 🕷️ Friendly Neighborhood Hero |
+| Day 25 | ⚡ Web-Slinging Specialist |
+| Day 50 | 🔥 New York's Protector |
+| Day 75 | 🛡️ Multiverse Defender |
+| Day 100 | 🏆 The Ultimate Spider-Man |
 
-# Navigate into the repository
-cd Code-Xpress-AITR
+<details>
+<summary><b>🔐 VIEW NEXT MISSION</b></summary>
 
-# Compile any daily solution
-g++ -std=c++17 "Day 31.cpp" -o solution
+**MISSION 50: HALF-CENTURY HERO**
 
-# Execute
-./solution
-```
+Keep solving. Keep learning. Never stop swinging.
 
----
-
-## 🛠️ TECH STACK
-
-
-
-\
-
+</details>
 
 ---
 
-## 🏆 THE 100-DAY COUNTDOWN
+## 🕸️ WEB OF CONTRIBUTIONS
 
-| Milestone          |  Target | Status |
-| :----------------- | :-----: | :----: |
-| First Web          |  Day 01 |    ✅   |
-| First 10 Missions  |  Day 10 |    ✅   |
-| First 25 Missions  |  Day 25 |    ✅   |
-| Halfway Point      |  Day 50 |   🔜   |
-| Final 25 Missions  |  Day 75 |   🔜   |
-| Ultimate Challenge | Day 100 |   🔒   |
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=BhaveshDave09&show_icons=true&theme=radical&hide_border=true" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BhaveshDave09&theme=radical&hide_border=true" height="165" />
+</p>
 
 ---
 
-## 🤝 CONNECT & COLLABORATE
+## 🎯 THE FINAL MISSION
 
-**Challenge:** AITR ACM — 100 Days of Code Xpress
+<p align="center">
+  <img src="https://img.shields.io/badge/37%20MISSIONS%20DONE-63%20TO%20GO-E62429?style=for-the-badge" />
+</p>
 
-**Developer:** Bhavesh Dave
+**This isn't just about solving 100 problems. It's about becoming 100 times better than yesterday.**
 
+<p align="center">
+  <b>🕷️ STAY CURIOUS. STAY CONSISTENT. KEEP SWINGING. 🕷️</b>
+</p>
 
-
----
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:991B1B,100:111827&height=120&section=footer" width="100%"/>
-
-### 🕷️ WITH GREAT POWER COMES GREAT RESPONSIBILITY.
-
-**31 DAYS DOWN. 69 TO GO.**
-
-</div>
-\</div>
+<p align="center">
+  Made with ❤️, C++ and a little Spider-Man obsession.
+  <br/>
+  <b>— Bhavesh Dave</b>
+</p>
